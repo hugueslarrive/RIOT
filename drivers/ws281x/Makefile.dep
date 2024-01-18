@@ -34,7 +34,7 @@ endif
 
 ifneq (,$(filter ws281x_spi,$(USEMODULE)))
   FEATURES_REQUIRED += periph_spi
-  FEATURES_REQUIRED += periph_dma
+#~   FEATURES_REQUIRED += periph_dma
   USEMODULE += periph_spi
-  USEMODULE += periph_dma
+#~   USEMODULE += periph_dma
 endif

@@ -7,6 +7,9 @@ include ../Makefile.drivers_common
 USEMODULE += ws281x_spi
 USEMODULE += xtimer
 
+USEMODULE += shell_cmds_default
+USEMODULE += ps
+
 EXTERNAL_BOARD_DIRS += $(RIOTBASE)/tests/build_system/external_board_dirs/esp-ci-boards
 
 include $(RIOTBASE)/Makefile.include
